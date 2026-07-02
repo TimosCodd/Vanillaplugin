@@ -1,0 +1,6 @@
+main: ${bukkit.main}
+name: ${project.name}
+version: ${project.version}
+description: ${project.description}
+Author: SmashMC
+softdepend: [SmashCore]
